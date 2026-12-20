@@ -1,0 +1,1 @@
+Place downloaded .woff2 / .ttf font files (e.g., Inter or Plus Jakarta Sans) in this folder and link them via @font-face in css/style.css for full offline typography.
